@@ -1,5 +1,5 @@
 self.assetsManifest = {
-  "version": "urQxN5X8",
+  "version": "irDHMFvs",
   "assets": [
     {
       "hash": "sha256-KKzzxJ3vh+sTIHPoyQWt71TOUvoXiCOa8xwO7okCVsY=",
@@ -118,8 +118,8 @@ self.assetsManifest = {
       "url": "_framework/Aggravation.ikexbdgstm.wasm"
     },
     {
-      "hash": "sha256-vTueblaVhLj1JbJv4GNbhDkRT5me8KoLmnQN0ClboqM=",
-      "url": "_framework/AllMultiplayerGames.WebAssembly.f9v8s21eep.wasm"
+      "hash": "sha256-uvwuQQyuwgeLfT7JC4RHkQA/rj10UaIxXUKd9cxcqLw=",
+      "url": "_framework/AllMultiplayerGames.WebAssembly.ix16wxnc8n.wasm"
     },
     {
       "hash": "sha256-9j6T1sayKY1KeI7YAHpSbqTJQE7PfIGs9RDqMWB2tbs=",
@@ -130,8 +130,8 @@ self.assetsManifest = {
       "url": "_framework/BasicBlazorLibrary.w9wctrb3yk.wasm"
     },
     {
-      "hash": "sha256-Upszk/O8VryYyY821RcCxgPr7qqSUcQwYgqQXwUg1VE=",
-      "url": "_framework/BasicGameFrameworkLibrary.ewmroge63n.wasm"
+      "hash": "sha256-LsoJTSjE3I8oJ1Re8qPx/ocOkfFVQs4RoW2+1WbV1n4=",
+      "url": "_framework/BasicGameFrameworkLibrary.yvnhzlotmw.wasm"
     },
     {
       "hash": "sha256-8mxQWHNwYo9STWUbItyoKDCLVtKU8s6Zd8pmTHashjo=",
@@ -278,8 +278,8 @@ self.assetsManifest = {
       "url": "_framework/GamePackageContractsLibrary.ynimj642so.wasm"
     },
     {
-      "hash": "sha256-r+2CLutONkYR9bq5dFBJfuSZvw9UQRAJo3OCP87vOjc=",
-      "url": "_framework/GamePackageSignalRClasses.vcu4bgx1ke.wasm"
+      "hash": "sha256-kGymAbXs5BZ5TdThTlq79lOpQmJfScA6XZkdyzWia7Y=",
+      "url": "_framework/GamePackageSignalRClasses.4n1dvtxo3d.wasm"
     },
     {
       "hash": "sha256-KmvLNtjGBWUpWe5fsgcCes62vp37pO+6hL3WPinWB08=",
@@ -366,8 +366,8 @@ self.assetsManifest = {
       "url": "_framework/Microsoft.AspNetCore.Http.Connections.Common.dihosqbmbm.wasm"
     },
     {
-      "hash": "sha256-3HuYtMei7jF+y2gmiFh8D3mZp5tBRZkBvTzTw+NxgpY=",
-      "url": "_framework/Microsoft.AspNetCore.SignalR.Client.Core.03v2ux3hv6.wasm"
+      "hash": "sha256-VMhEIVQMthmCiWKa88DUIm3BmpjKlX7MXLi4oDRxXG4=",
+      "url": "_framework/Microsoft.AspNetCore.SignalR.Client.Core.kanv8a0tcd.wasm"
     },
     {
       "hash": "sha256-oj0QswFYH25JJr/1uums4YFWBUR+2UvlAihaVoF6IV4=",
@@ -806,8 +806,8 @@ self.assetsManifest = {
       "url": "_framework/System.Text.RegularExpressions.d80lj3ejiv.wasm"
     },
     {
-      "hash": "sha256-YCK+VQLAH0mkSI5jRhJTH5PPhdA+7JesxWoq7CN6E9A=",
-      "url": "_framework/System.Threading.4j3vyue1ko.wasm"
+      "hash": "sha256-y6uz7FEokflYuPA4tcrVwT4nISVut2SdYVUsEChflpE=",
+      "url": "_framework/System.Threading.32szbycnaw.wasm"
     },
     {
       "hash": "sha256-jWjyYwGNENFVuOJLHXR3ZRscaI/bC4CrT6kUn8vg8u4=",
@@ -890,7 +890,7 @@ self.assetsManifest = {
       "url": "_framework/blazor.webassembly.js.map"
     },
     {
-      "hash": "sha256-wNxAz63XGfiotng0v/KDkiIU1UW60Y2ryt+I8s8+V2M=",
+      "hash": "sha256-CavEe21pJiHPM36+L00DgeUwUTluRoOLO0eRqJj/omw=",
       "url": "_framework/dotnet.js"
     },
     {
