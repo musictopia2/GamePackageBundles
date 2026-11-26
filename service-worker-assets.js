@@ -1,5 +1,5 @@
 self.assetsManifest = {
-  "version": "P8yCCF29",
+  "version": "urQxN5X8",
   "assets": [
     {
       "hash": "sha256-KKzzxJ3vh+sTIHPoyQWt71TOUvoXiCOa8xwO7okCVsY=",
@@ -118,8 +118,8 @@ self.assetsManifest = {
       "url": "_framework/Aggravation.ikexbdgstm.wasm"
     },
     {
-      "hash": "sha256-gOfe3oMuvmDrFd5+BfuY5vuf++YKhpqs6+QuKLwMTEg=",
-      "url": "_framework/AllMultiplayerGames.WebAssembly.cda4ffsxqi.wasm"
+      "hash": "sha256-vTueblaVhLj1JbJv4GNbhDkRT5me8KoLmnQN0ClboqM=",
+      "url": "_framework/AllMultiplayerGames.WebAssembly.f9v8s21eep.wasm"
     },
     {
       "hash": "sha256-9j6T1sayKY1KeI7YAHpSbqTJQE7PfIGs9RDqMWB2tbs=",
@@ -834,8 +834,8 @@ self.assetsManifest = {
       "url": "_framework/System.n1lgwvdeih.wasm"
     },
     {
-      "hash": "sha256-Y22UdiWyVN3oo5tiuO0QYEnS57SGfJ6jdIQ+m+6u6fo=",
-      "url": "_framework/TeeItUp.5a3g2r16p8.wasm"
+      "hash": "sha256-kn/OFUWrUOCKzg5pXR4ILstyMmT0bkVj/9Zib/1iOe8=",
+      "url": "_framework/TeeItUp.mqnlx9xu02.wasm"
     },
     {
       "hash": "sha256-PTrTeONWxNqEBTMCNGhRuEwLbYYsjQS2p51aSiIGJ8E=",
@@ -890,7 +890,7 @@ self.assetsManifest = {
       "url": "_framework/blazor.webassembly.js.map"
     },
     {
-      "hash": "sha256-KY43T5vUuy9PDJ3jK0ohcCYR/GTzDz9UbxBwfgkXqKs=",
+      "hash": "sha256-wNxAz63XGfiotng0v/KDkiIU1UW60Y2ryt+I8s8+V2M=",
       "url": "_framework/dotnet.js"
     },
     {

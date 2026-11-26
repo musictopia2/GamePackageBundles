@@ -1,10 +1,10 @@
-/* Manifest version: P8yCCF29 */
+/* Manifest version: urQxN5X8 */
 // Caution! Be sure you understand the caveats before publishing an application with
 // offline support. See https://aka.ms/blazor-offline-considerations
 self.importScripts('./service-worker-assets.js');
 
 //start
-const version = 11.8;
+const version = 11.9;
 //end
 
 const cacheNamePrefix = 'offline-cache-';
