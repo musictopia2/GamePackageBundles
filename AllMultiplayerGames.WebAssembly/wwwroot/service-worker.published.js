@@ -3,7 +3,7 @@
 self.importScripts('./service-worker-assets.js');
 
 //start
-const version = 11.10;
+const version = 11.11;
 //end
 
 const cacheNamePrefix = 'offline-cache-';
