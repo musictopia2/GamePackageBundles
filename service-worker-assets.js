@@ -1,5 +1,5 @@
 self.assetsManifest = {
-  "version": "irDHMFvs",
+  "version": "mdjASAmF",
   "assets": [
     {
       "hash": "sha256-KKzzxJ3vh+sTIHPoyQWt71TOUvoXiCOa8xwO7okCVsY=",
@@ -118,8 +118,8 @@ self.assetsManifest = {
       "url": "_framework/Aggravation.ikexbdgstm.wasm"
     },
     {
-      "hash": "sha256-uvwuQQyuwgeLfT7JC4RHkQA/rj10UaIxXUKd9cxcqLw=",
-      "url": "_framework/AllMultiplayerGames.WebAssembly.ix16wxnc8n.wasm"
+      "hash": "sha256-uT0dy+DBHA3O0IafpSDy+8hoe7fEbKkgiDvXvVF2P88=",
+      "url": "_framework/AllMultiplayerGames.WebAssembly.noxnkthi42.wasm"
     },
     {
       "hash": "sha256-9j6T1sayKY1KeI7YAHpSbqTJQE7PfIGs9RDqMWB2tbs=",
@@ -226,8 +226,8 @@ self.assetsManifest = {
       "url": "_framework/DeadDie96.1fweab579b.wasm"
     },
     {
-      "hash": "sha256-CDmcMm9RUXxuIn6e0q1K1DKxmLbjH4nEeJWQIta86vc=",
-      "url": "_framework/DealCardGame.sjgxbj93iz.wasm"
+      "hash": "sha256-7jUtYUAJtWPb5Jr9ijb0WtKi4V1r26cGmx9BvG0gLhA=",
+      "url": "_framework/DealCardGame.m3tzskq11c.wasm"
     },
     {
       "hash": "sha256-UasKjtABKpUFaTWITVopC1ZpphsVYC/he8Ey1+UoTY8=",
@@ -890,7 +890,7 @@ self.assetsManifest = {
       "url": "_framework/blazor.webassembly.js.map"
     },
     {
-      "hash": "sha256-CavEe21pJiHPM36+L00DgeUwUTluRoOLO0eRqJj/omw=",
+      "hash": "sha256-tRtbuNLGlz1wHMahZgOOV+VMK7rXZr4Mk2R0e/gE1t0=",
       "url": "_framework/dotnet.js"
     },
     {
