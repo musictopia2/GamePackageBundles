@@ -1,5 +1,5 @@
 self.assetsManifest = {
-  "version": "oVtygmjm",
+  "version": "SN0apjFt",
   "assets": [
     {
       "hash": "sha256-KKzzxJ3vh+sTIHPoyQWt71TOUvoXiCOa8xwO7okCVsY=",
@@ -106,168 +106,168 @@ self.assetsManifest = {
       "url": "_content/GameLoaderBlazorLibrary/serviceWorkerInterop.js"
     },
     {
-      "hash": "sha256-JoovBG6VqcbQjAGjp+yDP+IE8JB0Ig6/uWxbRRi8WXU=",
-      "url": "_framework/A21DiceGame.22tzokhssc.wasm"
+      "hash": "sha256-hH/gzDGazpngHau3pgfwdi6eF+fCtUwfbk2hYvudltA=",
+      "url": "_framework/A21DiceGame.4u0hut3nl5.wasm"
     },
     {
-      "hash": "sha256-CB3qJOTwup0xaSxGIzah/Z/ZFULURyerMHJ493QTVlc=",
-      "url": "_framework/A8RoundRummy.cjpfynl69q.wasm"
+      "hash": "sha256-6Ho5fBGtoqJXgqDsYfxUcdxc6ODFBMWbwRPIOJzFWUs=",
+      "url": "_framework/A8RoundRummy.8w25x3fpm7.wasm"
     },
     {
-      "hash": "sha256-/vjOjGg09kGQSDwBMRoIBg5SzdZ8XfDrWM0DB649t7s=",
-      "url": "_framework/Aggravation.ikexbdgstm.wasm"
+      "hash": "sha256-zFb+ptjPlCB5jQ9tf2PJBYE1GD4j/h1H1XBzpwKPciA=",
+      "url": "_framework/Aggravation.o9fualzb5a.wasm"
     },
     {
-      "hash": "sha256-dRWSC4Eo5pTqF6QDmWM6Gxm5xs9fK8/nYsD31fgn7+A=",
-      "url": "_framework/AllMultiplayerGames.WebAssembly.bc9ty1thkz.wasm"
+      "hash": "sha256-Q4VAl0m0oGhRgcHsEaLxrojh9y/YHxESoLWRzHfeSSY=",
+      "url": "_framework/AllMultiplayerGames.WebAssembly.njwexmx8jm.wasm"
     },
     {
-      "hash": "sha256-9j6T1sayKY1KeI7YAHpSbqTJQE7PfIGs9RDqMWB2tbs=",
-      "url": "_framework/Backgammon.2dig274uay.wasm"
+      "hash": "sha256-5b/siVYWM4JBd8g2kID7UR8Gp+5dZjjOa/Bv0roH5lU=",
+      "url": "_framework/Backgammon.dm8xyhh7hd.wasm"
     },
     {
       "hash": "sha256-ZCfSg+7cgGxnV+YGk27rAG3nuJCaYDy8SlnvugTLERI=",
       "url": "_framework/BasicBlazorLibrary.w9wctrb3yk.wasm"
     },
     {
-      "hash": "sha256-LsoJTSjE3I8oJ1Re8qPx/ocOkfFVQs4RoW2+1WbV1n4=",
-      "url": "_framework/BasicGameFrameworkLibrary.yvnhzlotmw.wasm"
+      "hash": "sha256-/eK6OI19EPwDiHLD9G3ZBjGZH90QzMhzolUK19J1th0=",
+      "url": "_framework/BasicGameFrameworkLibrary.do1q06wasz.wasm"
     },
     {
-      "hash": "sha256-8mxQWHNwYo9STWUbItyoKDCLVtKU8s6Zd8pmTHashjo=",
-      "url": "_framework/Battleship.udkjjrwxsu.wasm"
+      "hash": "sha256-zHjRGhnLnTSlmo320YURbrkuSSpKOTc4nMNForEzUQw=",
+      "url": "_framework/Battleship.g5v2la23vg.wasm"
     },
     {
-      "hash": "sha256-/w/Mz0f4tdxWW7hMH1u+cF4TrbL+cI6oAsmNjRj+osU=",
-      "url": "_framework/BattleshipLite.z7y77439je.wasm"
+      "hash": "sha256-y63ZMQyhY++bE5NYj8c0fAsq3Fd/PFSbhSyinD4EQgI=",
+      "url": "_framework/BattleshipLite.1lwl6hhcdc.wasm"
     },
     {
-      "hash": "sha256-L57mNpg4Qw2SpPEHni1OziU/83T9Ge7qnphNBxOkoJs=",
-      "url": "_framework/Bingo.hw83q6uk8h.wasm"
+      "hash": "sha256-oPXOe96EFgnnYcw1PXgCo8dS5bCrmxuuJEpwsNc8tgw=",
+      "url": "_framework/Bingo.s1y4didcqm.wasm"
     },
     {
-      "hash": "sha256-AjANdd/6BEv4QLi7QZ4sldudvPrcsK2QDJoaNhRvovg=",
-      "url": "_framework/BladesOfSteel.2nwvdnrybl.wasm"
+      "hash": "sha256-GA39cyoMtBc6eNjRJlQCqkuM+fNpqC77evT/OmMJUWI=",
+      "url": "_framework/BladesOfSteel.cffcorhfcr.wasm"
     },
     {
-      "hash": "sha256-/Ynn0jnFxheVnz1BNkZsvqgn6Ae1xj2sGREZTXXMakw=",
-      "url": "_framework/BowlingDiceGame.v9yyw50dh3.wasm"
+      "hash": "sha256-LZzKnpbbJ6Ea7imUvymoqTGuoSrvga8YvB2duhQpDN0=",
+      "url": "_framework/BowlingDiceGame.130jhxghz9.wasm"
     },
     {
-      "hash": "sha256-vPeYLwEuAQ6qyPCBR7WA0Z2KlkbkPxwl0aCAN6LvNuQ=",
-      "url": "_framework/CaliforniaJack.k4i24j1u2i.wasm"
+      "hash": "sha256-gLWd41wHKmtQH3tC3SGtnFG4yGPmg2ziybqXKO6GKH4=",
+      "url": "_framework/CaliforniaJack.gw7eq74a48.wasm"
     },
     {
-      "hash": "sha256-47IIz1fL/fhEE31FFB1WKrNIw9yMtmZAt6C5x1gpkVQ=",
-      "url": "_framework/Candyland.3kx4omoyar.wasm"
+      "hash": "sha256-7y6wLI+Alm1y0j5ZHk/xfa0oVvVtE0k49PupYyACD+Y=",
+      "url": "_framework/Candyland.foc3o9nqq8.wasm"
     },
     {
-      "hash": "sha256-Iy49Vi+luVfC0J9745ZUqSCEG+HXQbvJNkLGEQBQ5N0=",
-      "url": "_framework/Checkers.dw1xur2c28.wasm"
+      "hash": "sha256-hl1vRPtWHmghhCnZUBdm6PSYGxMkagqyNWpYnsO71a0=",
+      "url": "_framework/Checkers.yx8djbzruv.wasm"
     },
     {
-      "hash": "sha256-/PZEAiAfPO/+jylg3WWMpqx9EvkJcvUg9vRPasvoQ/g=",
-      "url": "_framework/Chess.8j5salw91t.wasm"
+      "hash": "sha256-9xaUGXGdGQddaQcDtNWDai3Ncz+sTmmmPnLtFa2NaPU=",
+      "url": "_framework/Chess.fe33rimg76.wasm"
     },
     {
-      "hash": "sha256-ppKaDdfNUXIAeukHX8DRG/zBiavXWA+79UCJo31dGdw=",
-      "url": "_framework/Chinazo.25v4k2ghm2.wasm"
+      "hash": "sha256-BkGg1lG+haodB8oXF1t56aJyDJ/AnwQIqm09dNfeqGQ=",
+      "url": "_framework/Chinazo.mkaahzhju1.wasm"
     },
     {
-      "hash": "sha256-HaFanUIIkAR3HFvMCYbeQlph8zg3UGb+KLVfJrtMNlE=",
-      "url": "_framework/ChineseCheckers.1zjoydfema.wasm"
+      "hash": "sha256-Jr56NTBWODWt/FCWZKaAU6VNChwZK1btiVuzLh7o1dY=",
+      "url": "_framework/ChineseCheckers.a0hf23xcbg.wasm"
     },
     {
-      "hash": "sha256-myJy96G2bEdyxHenRvuDclmVb+wYQswVRhy2ouSrnj0=",
-      "url": "_framework/ClueBoardGame.7lyinryfm3.wasm"
+      "hash": "sha256-5YGLEmdIOpiTD0IeVS9HI5wflYfTC/AlR2OQZ2Zz4jY=",
+      "url": "_framework/ClueBoardGame.ju9l5pfpda.wasm"
     },
     {
-      "hash": "sha256-6eJ0joYg15IuCYqVRxcUJpuRsOrc2IQ8XT68Bhrmaks=",
-      "url": "_framework/ClueCardGame.llyrntj7px.wasm"
+      "hash": "sha256-X8jZx4UfMkQTL5dC0xM779+3KGBj0JA2TkcK/U7TAIA=",
+      "url": "_framework/ClueCardGame.jb0jwwyyzf.wasm"
     },
     {
-      "hash": "sha256-COm7gk004ag+DC/HYUi1FhK4YKu7cDM7C4YNsEbSoIQ=",
-      "url": "_framework/CommonBasicLibraries.80chi0se9j.wasm"
+      "hash": "sha256-mMPRSXJJqXSiKGLO725mVcIb0LPjTIH0XQqECXBZShU=",
+      "url": "_framework/CommonBasicLibraries.s3q9clh5le.wasm"
     },
     {
-      "hash": "sha256-1zRD22l2shwJlucvuKMXnyHKq/BYY/Ctsh8W+k06Z+s=",
-      "url": "_framework/Concentration.j9kljyu933.wasm"
+      "hash": "sha256-pncxrM2ikEEhJmOGKQCzGaeTL0rh9ansD3wpRU7OTqY=",
+      "url": "_framework/Concentration.2dtk292it1.wasm"
     },
     {
-      "hash": "sha256-ADmgKJu/c7LtoMs2Q8ej6pmSdjorbd6PCA0vrZk/afI=",
-      "url": "_framework/ConnectFour.kjwlvg31cd.wasm"
+      "hash": "sha256-4LqI9+i9jCO2agaCMJwRkoBuMth2SP+wWVGwj0nUxTE=",
+      "url": "_framework/ConnectFour.w0goatoq97.wasm"
     },
     {
-      "hash": "sha256-qB9D6Z26nBPleYp3ju74itRosvRu22KQrwIem4AOZRg=",
-      "url": "_framework/ConnectTheDots.c3m63i8tqz.wasm"
+      "hash": "sha256-mJjAeJgoSybLnVnp6B24yUawtrcZBvBgvGsotqsqozA=",
+      "url": "_framework/ConnectTheDots.kpdc3d2twx.wasm"
     },
     {
-      "hash": "sha256-AEBGGdygSSS7OpxfsEaiQTXHg0b8KlZq1TFIUiXUY7w=",
-      "url": "_framework/Countdown.ourodoximp.wasm"
+      "hash": "sha256-yyPfz2VHUK5hS2oJIFIPsLvCgJtuZUCGEljnxtHTBbE=",
+      "url": "_framework/Countdown.3i487h9an9.wasm"
     },
     {
-      "hash": "sha256-ZMbRZ+cHbx/74fxyI7v7HAfv61UkvQwwlJb/JCzkH/w=",
-      "url": "_framework/CousinRummy.wf6wpix8of.wasm"
+      "hash": "sha256-+fcpFty9kUKiaTSyyb6ILY3+6qT9tOEfdY3IpRDD3S4=",
+      "url": "_framework/CousinRummy.j1hb9htm8n.wasm"
     },
     {
-      "hash": "sha256-4aPQvJljCqqbgpaFmuzajXaIIyYPP6wPidMDLV+K3xk=",
-      "url": "_framework/CoveredUp.7moy3ywwq3.wasm"
+      "hash": "sha256-CB4Wazzy00afh6ZO3YXGTP6FlS/9bJCAsfBRlluIUzM=",
+      "url": "_framework/CoveredUp.g6dducp1tv.wasm"
     },
     {
-      "hash": "sha256-J0h/y/DJNukxBS5FN18XWAVRJSajfuM37fMSkhOadEI=",
-      "url": "_framework/CrazyEights.3hcg5cxfle.wasm"
+      "hash": "sha256-tDUtBSzYCOo+HWfWH7XqIKTojtHphL05+8BXh6GngL0=",
+      "url": "_framework/CrazyEights.ghsuiyz05n.wasm"
     },
     {
-      "hash": "sha256-AVeuGVOGRbw5k/yirnxFa5WmqYF96hW8TZzPwz7togw=",
-      "url": "_framework/Cribbage.574bhjt3tr.wasm"
+      "hash": "sha256-3LKaXjC1xS/y3c7pXuya4BMqqIHlnHZdxzLfuRcD/O8=",
+      "url": "_framework/Cribbage.k8fgcgtskx.wasm"
     },
     {
-      "hash": "sha256-nQGk3KpPEesgOjvaEqOGN0C9QsUtfCzlwEhDgjmd5bA=",
-      "url": "_framework/DeadDie96.1fweab579b.wasm"
+      "hash": "sha256-dbdkxW7bqz5Ij2MkzqmPZ0wipbzvZKHeANQ+vcjW5i4=",
+      "url": "_framework/DeadDie96.pf09pt0su7.wasm"
     },
     {
-      "hash": "sha256-liEdaUwAMlB7DJ3aO79EUWmRaltMZHnE3uefTt9NZcI=",
-      "url": "_framework/DealCardGame.a7p0uldaqg.wasm"
+      "hash": "sha256-rkQo6glXk+zudzDebV5lFqsIhlOlvFZ9jdRqY5jI1KI=",
+      "url": "_framework/DealCardGame.m7ovvo9fag.wasm"
     },
     {
-      "hash": "sha256-UasKjtABKpUFaTWITVopC1ZpphsVYC/he8Ey1+UoTY8=",
-      "url": "_framework/DiceDominos.5bcc2w2w8r.wasm"
+      "hash": "sha256-hrz+ZSt0l/xtmhwbNVC/5100H83YfjMJ310Ak3WjGV0=",
+      "url": "_framework/DiceDominos.ankwotybvo.wasm"
     },
     {
-      "hash": "sha256-G7KQMuylnQn/+o7yebgqDPjbQqYohHFL2VYyruUsAK0=",
-      "url": "_framework/DominosRegular.duevp6u6jv.wasm"
+      "hash": "sha256-c1WQl/R8Q2cTMDoQDtxtNvRdB6zXWNljThAQJQ5cKAA=",
+      "url": "_framework/DominosRegular.bmxxphdjwk.wasm"
     },
     {
-      "hash": "sha256-CLmTT1ZMV7v8k1kvEaqg2TRIwHdlUJr7/GtRvmaHWu4=",
-      "url": "_framework/DummyRummy.gmtw9stm6c.wasm"
+      "hash": "sha256-NtM4md9FHBIvRFQI9s0qSpUAjiLLe13pceRfY+KNmP0=",
+      "url": "_framework/DummyRummy.y999gftfu8.wasm"
     },
     {
-      "hash": "sha256-F/g79O3Y/+cbCfm8p9eUTUcmQoo7yL3idktHQPBp/0c=",
-      "url": "_framework/DutchBlitz.jx6ciu0r6w.wasm"
+      "hash": "sha256-FhhXBONTBItZSRQlSm7gkzG5C9iee427bo4YU/SwSWw=",
+      "url": "_framework/DutchBlitz.ark8lae25i.wasm"
     },
     {
-      "hash": "sha256-DSxBlZ2EEA1n/PKevvFdV2dVfvof7VqgIFoBloL1z04=",
-      "url": "_framework/FillOrBust.ts0w86ktbm.wasm"
+      "hash": "sha256-R/TgxyFHIHTkhY7lyfpNjwKWBSGg4kHkFlapua48DMc=",
+      "url": "_framework/FillOrBust.1a1t4n28f8.wasm"
     },
     {
-      "hash": "sha256-rR4AdA3Oc4SjEntlU5fFKUDRqpbHaq3oHIm3Da1Dlyc=",
-      "url": "_framework/FiveCrowns.vxhmxr9pns.wasm"
+      "hash": "sha256-kBbnRl0TCr502dWv+M1v96CFTx6haJxYegTlULxVVYU=",
+      "url": "_framework/FiveCrowns.s1x1l9swql.wasm"
     },
     {
-      "hash": "sha256-6kuLCVgcLV5X6ouK3OS8O8KAGeZ9/2fmgkKMEi/YiBE=",
-      "url": "_framework/Flinch.yyknmb2a9z.wasm"
+      "hash": "sha256-SRTyEjiKeUSeOx5bcFvaD/dO3pjO85nk6Y+mAH+9hro=",
+      "url": "_framework/Flinch.jhg5tjawen.wasm"
     },
     {
-      "hash": "sha256-RdIpIFBsLRq1YVGnY5W+byfxp1r5GwBGt4jhtprLDdc=",
-      "url": "_framework/Fluxx.719sxk0q1b.wasm"
+      "hash": "sha256-wPGOHnb6UhBp4hHQLhflIzyIH56Ie/RylDvD0kdPhus=",
+      "url": "_framework/Fluxx.0kjj8oas3n.wasm"
     },
     {
-      "hash": "sha256-uQOTO6G5wUpEghFevxpoLSURbUDmhrHscBh1vmqJ4ME=",
-      "url": "_framework/FourSuitRummy.djoapk6yfu.wasm"
+      "hash": "sha256-LmxtMRQz2EOEIcZM5NpzoYqIPPXIv2Mk+dX1eh2jitQ=",
+      "url": "_framework/FourSuitRummy.yoty94tbb7.wasm"
     },
     {
-      "hash": "sha256-PButD00q9YwmaEDXVC1M3aZpFRPxqqR/rVW6o2W6KiA=",
-      "url": "_framework/GalaxyCardGame.g30jse4bov.wasm"
+      "hash": "sha256-8Ra6sKklUz9AVV8d7Sa8G96Nt4bwnYhXca0mplh5gk4=",
+      "url": "_framework/GalaxyCardGame.x4cy5knt9z.wasm"
     },
     {
       "hash": "sha256-bvcMWHnYaFIO2iadqe9cwR2HEvF20I6wfYt13Nzeqnk=",
@@ -282,56 +282,56 @@ self.assetsManifest = {
       "url": "_framework/GamePackageSignalRClasses.4n1dvtxo3d.wasm"
     },
     {
-      "hash": "sha256-KmvLNtjGBWUpWe5fsgcCes62vp37pO+6hL3WPinWB08=",
-      "url": "_framework/GermanWhist.mt4nr23ehz.wasm"
+      "hash": "sha256-MT3iL+NHu5wLj24AOfOzQSYNkGN5ri7fRvtEJflGKAE=",
+      "url": "_framework/GermanWhist.lvw7n1ool8.wasm"
     },
     {
-      "hash": "sha256-Utdjdj6bFA0oC6kEGg/BWIcgv7PO+ibsPKmgYAyC5bA=",
-      "url": "_framework/GoFish.ikjxajsvud.wasm"
+      "hash": "sha256-4TpWH5Qqoh2/ZE9bmU3mzsCZ1bg/DezrNFDL0Wb47zM=",
+      "url": "_framework/GoFish.jbk1owhkoa.wasm"
     },
     {
-      "hash": "sha256-CHyZGleciUYL2vLaKVc8ft753XnZAV9eHO3Rt3BnFaY=",
-      "url": "_framework/GolfCardGame.guc4aq7c9h.wasm"
+      "hash": "sha256-1RyhPMtt25zh3HEdSobhoV+DoR7M+z3rG4nTz15BDgU=",
+      "url": "_framework/GolfCardGame.vrwds0qzhn.wasm"
     },
     {
-      "hash": "sha256-2wrQ7ooAhUNjNV1mlbQfOnugUxzhH3cZzADzoMXFBoM=",
-      "url": "_framework/Hearts.zm2mcm79ha.wasm"
+      "hash": "sha256-hB2ptvAFpMLy/NKueN5lsIl8Ekd9X4XFj6ZRqWJD2yU=",
+      "url": "_framework/Hearts.odx6wh7q9d.wasm"
     },
     {
-      "hash": "sha256-01CMgrNr5A9ditaB4J8wyslrsGKiE8QmePWaEZz/9Q4=",
-      "url": "_framework/HitTheDeck.vty6v3blcg.wasm"
+      "hash": "sha256-cJVOv6iXSMSFAEoN/eEYFejK3eadDJVlPcDtrKV9bS0=",
+      "url": "_framework/HitTheDeck.8q2zy40urg.wasm"
     },
     {
-      "hash": "sha256-AJGeVU4fwyNgkvlM/0W6YFkrCojaAn5s0VurAOBJEik=",
-      "url": "_framework/HorseshoeCardGame.4j5sixt1b8.wasm"
+      "hash": "sha256-ujgajwDWego0W654qVI8Le8/TO7/GdctcVeNMDjcrxQ=",
+      "url": "_framework/HorseshoeCardGame.ej4nu9aa0t.wasm"
     },
     {
-      "hash": "sha256-EvvlU1fK32OUrVh0Nx+9Ub1qB+FdVOkGvbMWoaLgk1o=",
-      "url": "_framework/HuseHearts.ewy5l0pckp.wasm"
+      "hash": "sha256-Ilygn2nIUP09nKeYKBu3t/7t/4mt3RN13wQfyFZOe0Q=",
+      "url": "_framework/HuseHearts.y08ql3l159.wasm"
     },
     {
-      "hash": "sha256-BYqb3XcD1ZOJKtt7PGL4156FyT2RrDvlzfErDXVzV30=",
-      "url": "_framework/ItalianDominos.36a2mcl8dt.wasm"
+      "hash": "sha256-dLJuNdJ3UNf2zOGWNZPWExFZMDKReQCItsD/olNTFFA=",
+      "url": "_framework/ItalianDominos.07hyehpa2d.wasm"
     },
     {
-      "hash": "sha256-62CTy53FvYlKkieVjK/fCTo1o8PE/ZomkQI5eutX/Sw=",
-      "url": "_framework/Kismet.j6oa8o6oni.wasm"
+      "hash": "sha256-aLxS3ZE0CK6xxN9GPOOYmGy4f/S07yIdr0tIpocFw/U=",
+      "url": "_framework/Kismet.8ozcsm505v.wasm"
     },
     {
-      "hash": "sha256-hBAhB6JyOU5ewRSgMfYr3ITkUgv07hNE117SbjWotaY=",
-      "url": "_framework/LifeBoardGame.090dmahuib.wasm"
+      "hash": "sha256-uWXvP/vokAqQnAZs+mCuFs0ZrQ7ViRFbpySvcnsMiKE=",
+      "url": "_framework/LifeBoardGame.3l5wy1v3ie.wasm"
     },
     {
-      "hash": "sha256-w41SiI0XtMgg6W3Q3UkZwzhZ70JgDvLEB3UxuNJ2Tz8=",
-      "url": "_framework/LifeCardGame.njc9azflm1.wasm"
+      "hash": "sha256-+WuGsrISxuWmu8AEKHn5dkndEue6Gz+Z/gvlq2v0uk8=",
+      "url": "_framework/LifeCardGame.zh4twmaoak.wasm"
     },
     {
-      "hash": "sha256-4v1js4DACL2YGhGOjbEpOE3IHfAj1/dNTv2GaeF17Is=",
-      "url": "_framework/LottoDominos.u4jhbv8xpx.wasm"
+      "hash": "sha256-OjJUTKAqo6Zp2gE8w4NYF9QgPA9EKJKEkKXzspahY+I=",
+      "url": "_framework/LottoDominos.y2dcxd9bj3.wasm"
     },
     {
-      "hash": "sha256-xUgXmGjiRmV7Cu9PAf0FqEZ/1u22DZqeoPYc3yeqd1s=",
-      "url": "_framework/Mancala.9nsbn38w9y.wasm"
+      "hash": "sha256-gmro14iwrMZE5oX3BEcujlfDfP9WUWB3J5jzLexYPTI=",
+      "url": "_framework/Mancala.2ct0eigi43.wasm"
     },
     {
       "hash": "sha256-jnXFtzRKdC/ywf7FwmLddm837Ncrjt4QWtNafYCYECY=",
@@ -474,144 +474,144 @@ self.assetsManifest = {
       "url": "_framework/Microsoft.JSInterop.sdsvsefh07.wasm"
     },
     {
-      "hash": "sha256-qAe7BcT/1R9NzkWlnXUpZFBi7h2kBV1ht4iU/swQ95A=",
-      "url": "_framework/MilkRun.wae155vr1g.wasm"
+      "hash": "sha256-PHbldUpQl9ABWP8iVxQffvB8YAc9l9fJqqqG3EZxshk=",
+      "url": "_framework/MilkRun.c03coh6m1f.wasm"
     },
     {
-      "hash": "sha256-MzTcVQfuWa7hyDbB/bPBL8wXUhBSdtrFjgkIS90qq/U=",
-      "url": "_framework/Millebournes.lm2yu7jk9v.wasm"
+      "hash": "sha256-bKghqHpPkG0LocSaJbETrKTy+R7qTPr+eFmu07ZdA6M=",
+      "url": "_framework/Millebournes.otofxzhxmm.wasm"
     },
     {
-      "hash": "sha256-KwXYXTKEKqqNUJ1NoEfR9DSrRdirq/wiaAy46Yr8uQg=",
-      "url": "_framework/MonasteryCardGame.9fbgph4u33.wasm"
+      "hash": "sha256-AN+PzH/oEWNl0xQWmW5drRiy1SMzyi5JjVPHuMHf/po=",
+      "url": "_framework/MonasteryCardGame.c5gx7yyzsv.wasm"
     },
     {
-      "hash": "sha256-zhjmcQEzJIK9wFY8ZoD0aAJj3b8dE2LOPCRi+JIXjHE=",
-      "url": "_framework/MonopolyCardGame.2wbss0i4k7.wasm"
+      "hash": "sha256-a+a6/EHJ2p6OCVnhSaZ76OuMahYMAF1wC57182XClJw=",
+      "url": "_framework/MonopolyCardGame.tah45drzmm.wasm"
     },
     {
-      "hash": "sha256-wdVPaNCGamQDh3tCPDpdNOGJ8qLnqXup259p2LJ9+jY=",
-      "url": "_framework/MonopolyDicedGame.l3gtr9e948.wasm"
+      "hash": "sha256-9ahBGd1lRPCttabQTHb6KGlPpvR+bJZMrkkN11ESx1o=",
+      "url": "_framework/MonopolyDicedGame.3m7ygfxlw0.wasm"
     },
     {
       "hash": "sha256-1PjnEVgcbgkQXQ4kPZ00Z/VMawF9VGGcFcGlSptjFh4=",
       "url": "_framework/MultiplayerGamesBlazorLoaderLibrary.83u2w1ba73.wasm"
     },
     {
-      "hash": "sha256-6xX35z9FhpuYgnwi/00TrgQiMwWJ47Kvmy4CCRt+HVQ=",
-      "url": "_framework/OldMaid.tall32e24d.wasm"
+      "hash": "sha256-tWFraKigdZ4U0WY5D/TRkNE2AYPyIAZx9uPyuDHf2iU=",
+      "url": "_framework/OldMaid.hx8mrcewts.wasm"
     },
     {
-      "hash": "sha256-A9ob1zzKu+zRs48fpLO/OYTprj3+1fMxhgwuzOJ0nkA=",
-      "url": "_framework/Opetong.9d6rxvbe0n.wasm"
+      "hash": "sha256-7C7ih21BfMsp0sTCMyqTCgpM1nseMIqnPJjS731nj7I=",
+      "url": "_framework/Opetong.ckxw17unnd.wasm"
     },
     {
-      "hash": "sha256-uSMrLG/ix0TtEUL4BlBes18Mu2rpRzYA3fJf2m/KoW4=",
-      "url": "_framework/PassOutDiceGame.z5782xur0u.wasm"
+      "hash": "sha256-CWteipZi9HMTPcHFKKE+Bv68UTO0f9WMN9sfF070UI8=",
+      "url": "_framework/PassOutDiceGame.hmmepm3s9p.wasm"
     },
     {
-      "hash": "sha256-pjUIn5hAKpfscOGQigDtqxdVAHsoEy9OCyuNTWF5GxQ=",
-      "url": "_framework/Payday.enpykg0trj.wasm"
+      "hash": "sha256-6ytDDaJEo5A8SWCx2Zwmu/dK46HQiAa3m6j7Irsg6Tc=",
+      "url": "_framework/Payday.vjaimciucz.wasm"
     },
     {
-      "hash": "sha256-NT53vCxQa0uO5KWv+pfEBFc4yQiHCHacLNL9B0dqMGY=",
-      "url": "_framework/Phase10.716xpf5uq0.wasm"
+      "hash": "sha256-AgMxN3QikhR7u8Ol6LNAjKCDQQ6lzO+5/aJJlMEF+Ig=",
+      "url": "_framework/Phase10.epzt9s9uoc.wasm"
     },
     {
-      "hash": "sha256-ucs6zc1sa626oVS0OjwAzEqZpdfo5Mkal4RPqxqeQmg=",
-      "url": "_framework/PickelCardGame.zljw5ddfef.wasm"
+      "hash": "sha256-IxoVpRgyNbR4arx+/3dzNgZXUJyigzbaBk/J45pA1iQ=",
+      "url": "_framework/PickelCardGame.zst9b0jgae.wasm"
     },
     {
-      "hash": "sha256-WNkYtkR1DADc+Mp0ANEVdJbMm292VqMpuJTdufpC+ag=",
-      "url": "_framework/Pinochle2Player.cjb9k072i2.wasm"
+      "hash": "sha256-MrehwSeWGWWcqpTBwqhIrv0Ohu+C4nI1+7oQihO/izg=",
+      "url": "_framework/Pinochle2Player.ewsqwxv8nf.wasm"
     },
     {
-      "hash": "sha256-Ft0yPJ/RD4Rcx0PUlhIERxZprrpRR4/kGkq9XCjCSD0=",
-      "url": "_framework/Racko.uizpdskoil.wasm"
+      "hash": "sha256-nnyKvVDvXbFLmkSALedKL3c5B5MGtFHZW6cu/Yc0Ss0=",
+      "url": "_framework/Racko.y3txz690ev.wasm"
     },
     {
-      "hash": "sha256-ZhXI27b5sAMI/cceAP64TnJRFvPoqYOqOJGc1ZQ6h9I=",
-      "url": "_framework/RageCardGame.2dhqzijq8v.wasm"
+      "hash": "sha256-9p4w3H6yRAwjcTySCStx2iBTTcHsA660QBqqOLBmadU=",
+      "url": "_framework/RageCardGame.qjzwruvohf.wasm"
     },
     {
-      "hash": "sha256-HX3OBPT7yfPtrhlYAci0/nAVgiF8Ad2OR5gvIshmBcE=",
-      "url": "_framework/Risk.345ozwtcbo.wasm"
+      "hash": "sha256-NEA1yEHnRXa5kXDvNsRLFTFSwzDzZBpol1yIjFiIq9Y=",
+      "url": "_framework/Risk.8llagpquco.wasm"
     },
     {
-      "hash": "sha256-aql/SdOd9WK00Iis9uiKRgqffiMfQ2eCP64EDLm0nqA=",
-      "url": "_framework/RollEm.6ovx8k60o9.wasm"
+      "hash": "sha256-lL/Iu4IdW82Iym+72NPmtG2YFg9BVd8K959yfOPq2z0=",
+      "url": "_framework/RollEm.sof44xf2sh.wasm"
     },
     {
-      "hash": "sha256-j+Bo6/4Mamu3yGqrtzeHlDcXM2nar/SfchS8kkeTgBc=",
-      "url": "_framework/Rook.p6crh6igtg.wasm"
+      "hash": "sha256-Cj4iZLXLBtA352eHjAGty/MyPuVT7EsnrsXLY+YMvCI=",
+      "url": "_framework/Rook.m9bw99xz1c.wasm"
     },
     {
-      "hash": "sha256-1OGnDiCbFlXSoH0XHAbxWpxfZ5MnmMNjrakyoAeTR0Y=",
-      "url": "_framework/RoundsCardGame.gv07e8vlhy.wasm"
+      "hash": "sha256-u4LBnW1ECx85+35Qm3/9T6wNc8FRT44NKEdUYWX7jBc=",
+      "url": "_framework/RoundsCardGame.7h5kagmpl1.wasm"
     },
     {
-      "hash": "sha256-0hmGmAwllf7VGbq17yW7uk/y9p/NdIUfz8xBwu7bSKA=",
-      "url": "_framework/Rummy500.u8nu9njyua.wasm"
+      "hash": "sha256-JeaB+1bV1cN0SGjqEuvDsQ+WwwCkyuc4CB5ARUS01Gw=",
+      "url": "_framework/Rummy500.9zfd4s660u.wasm"
     },
     {
-      "hash": "sha256-j+S1bC2+W3xbIL7soooqZCyrph+CdgpK71JKL6v4EhU=",
-      "url": "_framework/RummyDice.7qyf7kpnud.wasm"
+      "hash": "sha256-YC6eBcAfdHhoWYiMc8jMZARod2fD9CzqNDcoUMu4e+A=",
+      "url": "_framework/RummyDice.slhhndnirh.wasm"
     },
     {
-      "hash": "sha256-qsBaDEA64TSBw5NzukdzHXpDN9Ci6IxbHZ6JOra9qtY=",
-      "url": "_framework/Savannah.eigf2ngxza.wasm"
+      "hash": "sha256-uGm6/RrdYwnoUoyFMYwtdWIerNX6h779KRqE1eIwKAU=",
+      "url": "_framework/Savannah.cjd7ab8aca.wasm"
     },
     {
-      "hash": "sha256-f20Nve0snRw6/k7gMZ+N4UdeeQ6tE2rn7U0VjM/FMlg=",
-      "url": "_framework/SequenceDice.b54qy97thj.wasm"
+      "hash": "sha256-ZxiEukhUqcSetKs0ID3sj8SX2F4TApL+/OCt5USi318=",
+      "url": "_framework/SequenceDice.5tgag538y9.wasm"
     },
     {
-      "hash": "sha256-2GAE2OkuTH+rvAQwQrgyXjOJxuEhgWACX+svOZ/Ru5c=",
-      "url": "_framework/ShipCaptainCrew.s365hgg4s9.wasm"
+      "hash": "sha256-SJVKtkHicEKbeUbCB+2ucUT6gai9en02PFu3KESJMg8=",
+      "url": "_framework/ShipCaptainCrew.sfowz9q7iw.wasm"
     },
     {
-      "hash": "sha256-9rf1UGWQ4yWBgJlr8vqM85OU7REwbtOk+sQY/kAfCLs=",
-      "url": "_framework/SinisterSix.acpfqs135r.wasm"
+      "hash": "sha256-Uq5KE7uAXNrGiuZLnL9Z6ovTLASeaRO17UdyeXTtvP8=",
+      "url": "_framework/SinisterSix.2jkb1d63k0.wasm"
     },
     {
-      "hash": "sha256-T+3fioMnLfynfCDe5uycP5GX4JYBj6bL4KDTxYwBi/M=",
-      "url": "_framework/SixtySix2Player.pqf4y67hen.wasm"
+      "hash": "sha256-dhwrkqM44J19qrr8lg/v9cBeoRKLFzVZof6daYH5PRc=",
+      "url": "_framework/SixtySix2Player.a7r77ck1r7.wasm"
     },
     {
-      "hash": "sha256-QhN6vFpus4QUcfvmrz+strco1/f8VRTqwbenvW/PqqY=",
-      "url": "_framework/Skipbo.2s5sfydww4.wasm"
+      "hash": "sha256-DdCC3B7K7LkMSRhw8t+qOLUr1tOrY/4/0kqCTiVQTaI=",
+      "url": "_framework/Skipbo.xjcy0v4pkz.wasm"
     },
     {
-      "hash": "sha256-DMhJWdedsdJ7M761dAHKGGHKAxZ1kmnTIUMWFgJiA30=",
-      "url": "_framework/SkuckCardGame.k2jyjc55ge.wasm"
+      "hash": "sha256-2GpJZF16uPWBrnM8h10Z2bcA+sL+v2Bhwr/ohdHQY/c=",
+      "url": "_framework/SkuckCardGame.k9lua12nwo.wasm"
     },
     {
-      "hash": "sha256-6G1mtiJRZLn7xu3k4mBNJnbl1hAn8Hff/PmYuWoZ9D4=",
-      "url": "_framework/SnagCardGame.og85szla55.wasm"
+      "hash": "sha256-1Uk6uXOs9PHbDY09OZPmz7VfryZZxpiDnZwfCMDZ/p8=",
+      "url": "_framework/SnagCardGame.zmn2iww4jt.wasm"
     },
     {
-      "hash": "sha256-du1ZC1aYpzZPJv3JJyyz92ReCrqP0McMxu5qrZMgSWE=",
-      "url": "_framework/SnakesAndLadders.uy1a9zbg6y.wasm"
+      "hash": "sha256-w8sllNisDZUjywVGVEHSmoNPQrEfxIt07jAFfVJIB4k=",
+      "url": "_framework/SnakesAndLadders.7z5eqnyyk9.wasm"
     },
     {
-      "hash": "sha256-agMBcY/T1LNdk9yuDxcYCiFcKCqUaUFHnVN5EITnpHw=",
-      "url": "_framework/Sorry.ev007umgfg.wasm"
+      "hash": "sha256-Rsg2FYLmDUF3PVzNrRJNtuX3A+PgteAn3y2Dof1xsDc=",
+      "url": "_framework/Sorry.eyno1ueyxh.wasm"
     },
     {
-      "hash": "sha256-lEuwoQim2SaXXCVONhvqfhwgNwg8VnqSUSCOzVqVCYk=",
-      "url": "_framework/SorryCardGame.4ur6i0pgh8.wasm"
+      "hash": "sha256-DYE+yWgCogyIK4+GgHIGXQHV81TBNwHGH72B0dICVhw=",
+      "url": "_framework/SorryCardGame.zc6r680pbs.wasm"
     },
     {
-      "hash": "sha256-+CISRrR1ZMfQhNf2MdfjeH2w9a9zjWsr2/j2SbduhXI=",
-      "url": "_framework/SorryDicedGame.cfuco8cbvy.wasm"
+      "hash": "sha256-TwxlZp59WCXqneQGisVa0PKB3BMZruCAEQ09DH8TN3Y=",
+      "url": "_framework/SorryDicedGame.dx86l71zkj.wasm"
     },
     {
-      "hash": "sha256-vcZyFn2jlp4CXdevKIU1qSCmeV/9u3xXaPCaRHAMJJw=",
-      "url": "_framework/Spades2Player.hnb78671tb.wasm"
+      "hash": "sha256-HGfDlh6j/5AXzam9qmeYZisPpelmNyk9A1MNmlS9YwA=",
+      "url": "_framework/Spades2Player.wz5bkcbuao.wasm"
     },
     {
-      "hash": "sha256-RGm0XwMIIxuVqFWCd9vPbDNZmYgOsB2Cl6EfKk68W+8=",
-      "url": "_framework/Spades4Player.0jtxfts79v.wasm"
+      "hash": "sha256-I/jLdC4m6xEvFrf1j+ZknLlOLs56QkNZd9yKyGFBLJk=",
+      "url": "_framework/Spades4Player.jor0keu4pg.wasm"
     },
     {
       "hash": "sha256-TCLdtWLWcK3MJI8aGycUgHSDGnsO1CY5cCZc6L7Cnd8=",
@@ -762,8 +762,8 @@ self.assetsManifest = {
       "url": "_framework/System.ObjectModel.7kgla4n2ny.wasm"
     },
     {
-      "hash": "sha256-Svmjpha7I/PSb041ea2I6VfI7c3dUd3HSew60PZFEI4=",
-      "url": "_framework/System.Private.CoreLib.emdbd8a0vz.wasm"
+      "hash": "sha256-140wnLEi6IvgFxbwUahB1vkyq6rW5nxpdtneF5EvD+A=",
+      "url": "_framework/System.Private.CoreLib.90ikqcl2y3.wasm"
     },
     {
       "hash": "sha256-h/j4UEW2Raxzftvvj8h13YBBlNl8oYeSuI3sqpZkqjE=",
@@ -786,12 +786,12 @@ self.assetsManifest = {
       "url": "_framework/System.Runtime.InteropServices.h45u78t9gg.wasm"
     },
     {
-      "hash": "sha256-LhVVTHEQTytI4zBMm2bX62Uy9v89yXEPANGfFJez8dM=",
-      "url": "_framework/System.Runtime.e8086vgz0m.wasm"
+      "hash": "sha256-V74K1To932fzPJDTlV8b1ACm6nOt4kPQ1m80xMHP2cE=",
+      "url": "_framework/System.Runtime.pgd25jsecw.wasm"
     },
     {
-      "hash": "sha256-d/lyUBQAA5baM9sd+8+UDDNfORWhJcLRCHClo4UnIA4=",
-      "url": "_framework/System.Security.Cryptography.tfhlz62zka.wasm"
+      "hash": "sha256-xTH7mPnqdlcCDHAnIpt8tFhH99BrHgF9owj+iFPzMDw=",
+      "url": "_framework/System.Security.Cryptography.pz85htrutk.wasm"
     },
     {
       "hash": "sha256-oIdlhOoghVdd+nFRZ8kZ/ANp03yGlv9h8ofx4GEZlME=",
@@ -834,52 +834,52 @@ self.assetsManifest = {
       "url": "_framework/System.n1lgwvdeih.wasm"
     },
     {
-      "hash": "sha256-kn/OFUWrUOCKzg5pXR4ILstyMmT0bkVj/9Zib/1iOe8=",
-      "url": "_framework/TeeItUp.mqnlx9xu02.wasm"
+      "hash": "sha256-9fNugJYEZ2nW7RqKtzKPhGP8oMjuBZZB81s3k054qj0=",
+      "url": "_framework/TeeItUp.79wn9ospc1.wasm"
     },
     {
-      "hash": "sha256-PTrTeONWxNqEBTMCNGhRuEwLbYYsjQS2p51aSiIGJ8E=",
-      "url": "_framework/ThinkTwice.rmlpo9bsnq.wasm"
+      "hash": "sha256-pHG3f6QEXuQ4UHKkDRYcEpMuaQAbm8mXGkrvabAt6+M=",
+      "url": "_framework/ThinkTwice.kcugks3bzl.wasm"
     },
     {
-      "hash": "sha256-k6KQnDw5XyFFqMO6URD5ICq3il/cP8D1A2LdHnAkuhk=",
-      "url": "_framework/ThreeLetterFun.nrbsgu3cnl.wasm"
+      "hash": "sha256-LTzzQmrQxoy9d7Z5wE0Bu0CNYzr0JTWVQ2pcHluAWtY=",
+      "url": "_framework/ThreeLetterFun.ryzrpb1gsl.wasm"
     },
     {
-      "hash": "sha256-jvi4/pNIQdHbf5jDAQXJmdbWozJ/smxPlLl0fO8FT+c=",
-      "url": "_framework/TicTacToe.i0ee1i2uya.wasm"
+      "hash": "sha256-NWTcwsMgnNJ9o9ayhiNX1jlh/IOjp8rkHy/G5B/qIGQ=",
+      "url": "_framework/TicTacToe.du3j69s6yi.wasm"
     },
     {
-      "hash": "sha256-iK41sXhCWekAB5qutgNPJk/cXsu+LvbVgoAReuh9ayw=",
-      "url": "_framework/TileRummy.49o7o06bqy.wasm"
+      "hash": "sha256-8TbglCqIyj2mR+MMgogUHYh/LTSUYK6Uxr/OyXnXrMc=",
+      "url": "_framework/TileRummy.n271jnwp99.wasm"
     },
     {
-      "hash": "sha256-ufNx1J15OxwbhkIhP3pdy2zXRnllM/HjgNIjb4wr9PA=",
-      "url": "_framework/Trouble.hymyzepvtx.wasm"
+      "hash": "sha256-kUpTKPfi4wAiAVIJHuAUUYwXu2aWTm4hnNqrd/3IJTg=",
+      "url": "_framework/Trouble.t503vy6aks.wasm"
     },
     {
-      "hash": "sha256-B1rZQQHbppVRgdo5o6mmI0MSVeybYOkAI1Roy1HBVfU=",
-      "url": "_framework/Uno.b3pgb3mtfz.wasm"
+      "hash": "sha256-1EyoqhR1hOIZ5E7Uv4hgcyAnV/0sVMLKiHSm4W9V+mc=",
+      "url": "_framework/Uno.cqmrdpv2m2.wasm"
     },
     {
-      "hash": "sha256-uNla1zlZj+1SM76caEJvshBSttiQAoApLdR8Eb1rCkQ=",
-      "url": "_framework/Xactika.cz816k6k0x.wasm"
+      "hash": "sha256-ZdAXtE3yjaIIELTZWyYDojVhcE1oDADhjtOTvME318A=",
+      "url": "_framework/Xactika.hhz3eri3xt.wasm"
     },
     {
-      "hash": "sha256-sVRSHtXptUN52O9XnbJ5nR2SMwEPZsh5PhzjScGP74s=",
-      "url": "_framework/YaBlewIt.9iaatd70om.wasm"
+      "hash": "sha256-RLwKJme7wBfinBYM1CtUflNA2ilLwYId0OpXoyfD0sk=",
+      "url": "_framework/YaBlewIt.4qxw9mhk0k.wasm"
     },
     {
-      "hash": "sha256-8RuWQs1WHj5Zh+eDNVHGiD8yCYo43SZ9NmonnTn2nr4=",
-      "url": "_framework/YachtRace.h41147id4y.wasm"
+      "hash": "sha256-GP468XMt5eAEW5iy7CYEJu6qVUm2dinyR9j6/56glsQ=",
+      "url": "_framework/YachtRace.ocdqsbt32x.wasm"
     },
     {
-      "hash": "sha256-tZr35w6eMbWjA4rY5F/OD3vdYr+TMZ4zgKCxzFkngpU=",
-      "url": "_framework/Yahtzee.rgvgmbsj76.wasm"
+      "hash": "sha256-MXSBRbiLKi9a3/tffnTL6zCxn4HLJv9B2JaPuuHJaVA=",
+      "url": "_framework/Yahtzee.dpm9dvl1dn.wasm"
     },
     {
-      "hash": "sha256-HqLrjh29Mcky1I/Szmf8dqnB9Uyl1HDcbNc7WjYQJC4=",
-      "url": "_framework/YahtzeeHandsDown.mudgsjzgdq.wasm"
+      "hash": "sha256-Gb1J4oVLNTY+NKtSVxkNgBNPFg/fsqziku0/NO3oS/c=",
+      "url": "_framework/YahtzeeHandsDown.tfyzwpspwi.wasm"
     },
     {
       "hash": "sha256-h5BykV52WXDQQYSSeQYmnw2hLafu9fcAvqRQUCbYr2Q=",
@@ -890,7 +890,7 @@ self.assetsManifest = {
       "url": "_framework/blazor.webassembly.js.map"
     },
     {
-      "hash": "sha256-AAzzZewWgYsiuAFLdrHEzq/DA2rvSeaAaH80gbx6/Cw=",
+      "hash": "sha256-i7G2wRzr1bZa3TkepQUNvEhYp9HgYCNHVy6koykOSB0=",
       "url": "_framework/dotnet.js"
     },
     {
